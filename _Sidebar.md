@@ -1,5 +1,5 @@
 ## Quick Links
 
-* [Roadmap](roadmap/index)
-* [Technologies](technologies/index)
-* [Components](components/index)
+* [Roadmap](Roadmap)
+* [Technologies](Technologies)
+* [Components](Components)
